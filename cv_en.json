@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Rodolfo Echemendía Quintana",
-    "label": "Scala Software Engineer",
+    "label": "Tech Lead & Scala/Data Engineer",
     "image": "/profile.jpeg",
     "email": "rodobarcaaa@gmail.com",
     "phone": "(+598) 096 434 473",
-    "url": "https://rodobarcaaa.github.io/online-cv/",
-    "summary": "Experienced software engineer in the technology industry, skilled in Scala for developing primarily backend web products, including REST and GraphQL web services, database connections, and interaction with third-party. I've also ventured into data engineering, leveraging my Scala expertise and seamlessly integrating with tools like Spark. Additionally, I bring leadership qualities with strong management and interpersonal skills.",
+    "url": "https://rechemendia.com",
+    "summary": "Software engineer working mainly in Scala, on backend services and data platforms. I'm currently a tech lead at Globant, on the Disney Streaming account. Before that I led a team at Atix Labs on a platform for Ethiopia's Ministry of Education, and I co-founded the travel agency MeVuelo as its CTO. I use AI tools such as Claude Code in my daily work, and I build Aurum Finances, a personal finance app, on my own.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -40,52 +40,43 @@
   "work": [
     {
       "name": "Globant / Disney Streaming",
-      "position": "Tech Lead & Scala Engineer",
+      "position": "Tech Lead & Scala/Data Engineer",
       "url": "https://www.globant.com/",
       "startDate": "2023-11-01",
       "endDate": null,
-      "summary": "Focus on high-performance backend APIs and large-scale data engineering.",
+      "summary": "Data platform of streaming and batch jobs on Spark and Databricks. Built from scratch a web-services application that serves data-lake data with low latency. Migrated the data pipelines to Databricks Asset Bundles, and CI/CD from Jenkins to GitHub Actions.",
       "highlights": [
-        "Managing a data-core platform with 30+ jobs, including streaming and batch workflows.",
-        "Generating multiple reports efficiently using Databricks with Spark and scheduled workflows.",
-        "Serving an average of 30~80 RPS for backend APIs built with smithy, Scala, OpenSearch and DDD architecture.",
-        "Extensively leveraging AI tools to optimize development and workflows.",
         "Technologies: Scala, smithy, Http4s, Apache Spark, Databricks, AWS, Github Actions, Apache Airflow, Cats, Cats Effects, opensearch, Spinnaker, Jenkins, Claude Code, Kiro CLI"
       ]
     },
     {
       "name": "Globant / Blockchain Studio",
-      "position": "Tech Lead",
+      "position": "Tech Lead & Scala Engineer",
       "url": "https://www.globant.com/",
       "startDate": "2022-10-01",
       "endDate": "2023-10-01",
-      "summary": "Same as before; Globant acquired Atixlabs.",
+      "summary": "Continued leading the Ethiopia Ministry of Education project after Globant acquired Atix Labs.",
       "highlights": []
     },
     {
       "name": "Atix Labs",
-      "position": "Tech Lead / Scala Engineer",
+      "position": "Tech Lead & Scala Engineer",
       "url": "https://www.atixlabs.com/",
       "startDate": "2021-05-01",
       "endDate": "2022-09-01",
-      "summary": "Led the engineering team for Ethiopia's National Education System with blockchain identity integration.",
+      "summary": "Led the team building Ethiopia's Ministry of Education platform, with student records and digital identity on the Cardano blockchain.",
       "highlights": [
-        "Led the development of scalable REST APIs for the Ethiopia National Education project using Scala and functional programming.",
-        "Maintenance and creating of libraries/seeds for help the internal Scala Development",
-        "Integration with blockchain technologies, creation of DID, CredentialID, and Cardano blockchain through Atala-SDK",
         "Technologies: Scala, Play Framework, Monix Task, Cats, Slick, PostgreSQL, Tapir, Gatling, Blockchain, Atala-SDK, Apache Kafka, Redis, Docker, Sonarqube"
       ]
     },
     {
-      "name": "MeVuelo",
+      "name": "Travelonux & MeVuelo",
       "position": "Co-Founder & CTO",
       "url": "https://www.mevuelo.com/",
       "startDate": "2018-01-01",
       "endDate": "2021-12-31",
-      "summary": "Co-founded and led product and engineering for an omnichannel travel agency during its early growth.",
+      "summary": "Built and ran the technology of an omnichannel travel agency: supplier integrations, pricing, CRM and ERP.",
       "highlights": [
-        "Product Development Area as Product Owner and Product Manager",
-        "Maintenance and creating of libraries for help the internal Scala Development",
         "Technologies: Scala, Play Framework, Cats, Cats Effects, Slick, Sangria (GraphQL), Node, Python, MongoDB, Redis, PostgreSQL, MySQL, AWS, Docker, Git, Github Actions"
       ]
     },
@@ -95,9 +86,8 @@
       "url": "https://bqn.com.uy/",
       "startDate": "2016-03-01",
       "endDate": "2017-12-01",
-      "summary": "Development of web services and applications for the management of lotteries and bets.",
+      "summary": "Web services and applications for lottery and betting management, in Scala and Java.",
       "highlights": [
-        "Development of web services and applications using Scala and Java",
         "Technologies: Scala, Java, Play Framework, Cats, Slick, MySQL, Jenkins, Git"
       ]
     }

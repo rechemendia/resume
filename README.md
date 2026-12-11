@@ -3,7 +3,7 @@
 <div align="center">
 <img src="public/profile.jpeg" height="150px" width="auto" style="border-radius: 50%" /> 
 <h2>
-    <em>Scala Software Engineer</em> Professional Portfolio
+    <em>Tech Lead &amp; Scala/Data Engineer</em> Professional Portfolio
 </h2>
 <p>
 Minimalist resume optimized for web, print, and PDF.

@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Rodolfo Echemendía Quintana",
-    "label": "Tech Lead e ingeniero Scala/Data",
+    "label": "Ingeniero de software · Scala, backend y datos · Buenas prácticas para construir con IA",
     "image": "/profile.jpeg",
     "email": "rodobarcaaa@gmail.com",
     "phone": "(+598) 096 434 473",
     "url": "https://rechemendia.com",
-    "summary": "Ingeniero de software, trabajo sobre todo con Scala, en servicios backend y plataformas de datos. Hoy soy tech lead en Globant, en la cuenta de Disney Streaming. Antes lideré un equipo en Atix Labs en una plataforma para el Ministerio de Educación de Etiopía, y cofundé la agencia de viajes MeVuelo como CTO. Uso herramientas de IA como Claude Code en mi trabajo diario, y por mi cuenta construyo Aurum Finances, una app de finanzas personales.",
+    "summary": "Ingeniero de software, trabajo sobre todo con Scala, en servicios backend y plataformas de datos. Trabajo en Globant, donde lideré equipos en proyectos para Disney Streaming y para el Ministerio de Educación de Etiopía. Antes cofundé la agencia de viajes MeVuelo y llevé su tecnología. Comparto lo que aprendo sobre construir software con IA de forma que aguante en producción, y construyo por mi cuenta Aurum Finances, una app de finanzas personales, como ejemplo público de ese trabajo.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -39,12 +39,21 @@
   },
   "work": [
     {
+      "name": "Globant",
+      "position": "Senior Data Engineer",
+      "url": "https://www.globant.com/",
+      "startDate": "2027-01-01",
+      "endDate": null,
+      "summary": "Proyecto de implementación de datos para un cliente global.",
+      "highlights": []
+    },
+    {
       "name": "Globant / Disney Streaming",
       "position": "Tech Lead e ingeniero Scala/Data",
       "url": "https://www.globant.com/",
       "startDate": "2023-11-01",
-      "endDate": null,
-      "summary": "Plataforma de datos con jobs de streaming y batch en Spark y Databricks. Construí desde cero una aplicación de web services que sirve datos del data lake con baja latencia. Migré los pipelines de datos a Databricks Asset Bundles, y el CI/CD de Jenkins a GitHub Actions.",
+      "endDate": "2026-12-31",
+      "summary": "Lideré una plataforma de datos con jobs de streaming y batch en Spark y Databricks. Construí desde cero una aplicación de web services que sirve datos del data lake con baja latencia. Migré los pipelines de datos a Databricks Asset Bundles, y el CI/CD de Jenkins a GitHub Actions.",
       "highlights": [
         "Tecnologías: Scala, smithy, Http4s, Apache Spark, Databricks, AWS, Github Actions, Apache Airflow, Cats, Cats Effects, opensearch, Spinnaker, Jenkins, Claude Code, Kiro CLI"
       ]
@@ -78,17 +87,6 @@
       "summary": "Construí y llevé la tecnología de una agencia de viajes omnicanal: integraciones con proveedores, precios, CRM y ERP.",
       "highlights": [
         "Tecnologías: Scala, Play Framework, Cats, Cats Effects, Slick, Sangria (GraphQL), Node, Python, MongoDB, Redis, PostgreSQL, MySQL, AWS, Docker, Git, Github Actions"
-      ]
-    },
-    {
-      "name": "BQN Custom Technology",
-      "position": "Ingeniero de Software",
-      "url": "https://bqn.com.uy/",
-      "startDate": "2016-03-01",
-      "endDate": "2017-12-01",
-      "summary": "Servicios web y aplicaciones para la gestión de loterías y apuestas, en Scala y Java.",
-      "highlights": [
-        "Tecnologías: Scala, Java, Play Framework, Cats, Slick, MySQL, Jenkins, Git"
       ]
     }
   ],
